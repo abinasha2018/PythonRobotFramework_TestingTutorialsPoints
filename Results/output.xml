@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Rebot 7.3.2 (Python 3.13.3 on win32)" generated="2025-11-09T15:08:02.536931" rpa="false" schemaversion="5">
+<suite id="s1" name="Parall" source="C:\Users\abina\PycharmProjects\DemoSeleniumRobot\Parall">
+<suite id="s1-s1" name="TC 01" source="C:\Users\abina\PycharmProjects\DemoSeleniumRobot\Parall\TC_01.robot">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>Opening brower</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.123060" elapsed="0.000615"/>
+</kw>
+<test id="s1-s1-t1" name="TC01" line="9">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.125019" elapsed="0.000505"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC01 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.125889" elapsed="0.000480"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.126752" elapsed="0.000353"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:47.124136" elapsed="0.003079"/>
+</test>
+<test id="s1-s1-t2" name="TC02" line="11">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.128850" elapsed="0.000468"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC02 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.129619" elapsed="0.000502"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.130527" elapsed="0.000370"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:47.128159" elapsed="0.002885"/>
+</test>
+<test id="s1-s1-t3" name="TC03" line="13">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.131987" elapsed="0.000481"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC03 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.132684" elapsed="0.000506"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.133578" elapsed="0.000422"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:47.131554" elapsed="0.002620"/>
+</test>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>closing brower</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.135227" elapsed="0.000325"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:47.119000" elapsed="0.009000"/>
+</suite>
+<suite id="s1-s2" name="TC 02" source="C:\Users\abina\PycharmProjects\DemoSeleniumRobot\Parall\TC_02.robot">
+<test id="s1-s2-t1" name="TC01Test" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-09T15:07:47.553213" level="INFO">Opening browser 'headlesschrome' to base url 'https://www.google.com/'.</msg>
+<arg>${url}</arg>
+<arg>${browserName}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.552639" elapsed="2.644269"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-09T15:07:50.197484" elapsed="0.028564"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-09T15:07:52.227569" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-09T15:07:50.226397" elapsed="2.001634"/>
+</kw>
+<kw name="enterValuesField">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-09T15:07:52.231715" level="INFO">Typing text 'Abinasha' into text field 'name:q'.</msg>
+<arg>name:q</arg>
+<arg>Abinasha</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-09T15:07:52.230949" elapsed="0.142081"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-09T15:07:54.374760" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-09T15:07:52.373516" elapsed="2.001534"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-09T15:07:54.376013" level="INFO">Clicking button 'name:btnK'.</msg>
+<arg>name:btnK</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-09T15:07:54.375461" elapsed="0.504719"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:52.229113" elapsed="2.651606"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-09T15:07:59.882336" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-09T15:07:54.881299" elapsed="5.001257"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-09T15:07:59.882852" elapsed="2.196565"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:07:47.551128" elapsed="14.528917"/>
+</test>
+<status status="PASS" start="2025-11-09T15:07:47.120821" elapsed="14.960617"/>
+</suite>
+<doc>[https://pabot.org/?ref=log|Pabot] result from 2 executions.</doc>
+<status status="PASS" start="2025-11-09T15:07:47.091000" elapsed="14.993000"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Parall" id="s1" pass="4" fail="0" skip="0">Parall</stat>
+<stat name="TC 01" id="s1-s1" pass="3" fail="0" skip="0">Parall.TC 01</stat>
+<stat name="TC 02" id="s1-s2" pass="1" fail="0" skip="0">Parall.TC 02</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

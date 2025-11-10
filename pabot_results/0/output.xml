@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.3 on win32)" generated="2025-11-09T15:05:14.452618" rpa="false" schemaversion="5">
+<suite id="s1" name="Parall" source="C:\Users\abina\PycharmProjects\DemoSeleniumRobot\Parall">
+<suite id="s1-s1" name="TC 01" source="C:\Users\abina\PycharmProjects\DemoSeleniumRobot\Parall\TC_01.robot">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>Opening brower</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.527163" elapsed="0.000498"/>
+</kw>
+<test id="s1-s1-t1" name="TC01" line="9">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.528515" elapsed="0.000362"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC01 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.529093" elapsed="0.000365"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.529818" elapsed="0.000360"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:05:14.527933" elapsed="0.002354"/>
+</test>
+<test id="s1-s1-t2" name="TC02" line="11">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.531868" elapsed="0.000380"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC02 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.532530" elapsed="0.000334"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.533225" elapsed="0.000320"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:05:14.531233" elapsed="0.002443"/>
+</test>
+<test id="s1-s1-t3" name="TC03" line="13">
+<kw name="Log To Console" owner="BuiltIn" type="SETUP">
+<arg>LoginPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.534432" elapsed="0.000255"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>TC03 Test Case Execute</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.534863" elapsed="0.000272"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>LogoutPage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.535373" elapsed="0.000250"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:05:14.534031" elapsed="0.001682"/>
+</test>
+<kw name="Log To Console" owner="BuiltIn" type="TEARDOWN">
+<arg>closing brower</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-09T15:05:14.536454" elapsed="0.000312"/>
+</kw>
+<status status="PASS" start="2025-11-09T15:05:14.524074" elapsed="0.012781"/>
+</suite>
+<status status="PASS" start="2025-11-09T15:05:14.491124" elapsed="0.047165"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Parall" id="s1" pass="3" fail="0" skip="0">Parall</stat>
+<stat name="TC 01" id="s1-s1" pass="3" fail="0" skip="0">Parall.TC 01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

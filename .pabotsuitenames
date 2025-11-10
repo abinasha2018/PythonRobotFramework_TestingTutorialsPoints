@@ -1,0 +1,6 @@
+datasources:1c0dea0077ec3b4a27c9f473c39d718bf9ac3905
+commandlineoptions:97d170e1550eee4afc0af065b78cda302a97674c
+suitesfrom:no-suites-from-option
+file:a3dfcc28f91c8c413fede6031d06e27274cc8829
+--suite Parall.TC 01
+--suite Parall.TC 02
